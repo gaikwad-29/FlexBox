@@ -1,0 +1,97 @@
+
+*{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      background-color:hsl(47, 88%, 63%) ;
+      flex-direction: column;
+}
+
+a{
+    text-decoration: none;
+    font-size: 15px;
+    padding: 5px;
+    font-weight: bold;
+}
+#next{
+   align-self: flex-end;
+ margin:10px;
+ margin-left: 10px;
+ height: 30px;
+ width: 100px;
+  background-color: antiquewhite;
+  border-radius: 10px;
+  color: blue;
+  border: none;
+  font-weight: bold;
+}
+#next:hover{
+    background-color: lawngreen;
+    color: whitesmoke;
+}
+
+/* .container{
+  
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.card{
+    height: 80%;
+    width: 25%;
+ border: 2px solid black;
+ border-radius: 10px;
+ box-shadow:10px 10px 5px;
+ background-color:  hsl(0, 0%, 100%);
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+padding: 15px;
+}
+
+.image>img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button>button{
+    width: 30%;
+    height:20px;
+ background-color:hsl(47, 88%, 63%);
+ border: none;
+ border-radius: 5px;
+font-weight: bold;
+}
+#para{
+    color: hsl(0, 0%, 42%);
+}
+.miniImage{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.miniImage>img{
+    height: 60%;
+}

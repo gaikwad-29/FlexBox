@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color:  hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    height: 80%;
+    width: 25%;
+    background-color: hsl(0, 0%, 12%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10PX;
+    
+}
+.buttons>button:hover{
+    background-color:lawngreen;
+}
+
+
+.buttons>button{
+    height:35px;
+    width:250px;
+    border-radius: 5px;
+    border: none;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.img>img{
+    border-radius: 50%;
+    height: 70px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+h3{
+    color: hsl(0, 0%, 100%);
+}
+h3:hover{
+  color:lawngreen ;
+}
+
+.info>p{
+    color:  hsl(75, 94%, 57%);
+}
+.para>p{
+    color: hsl(0, 0%, 100%);
+   font-size: small;
+}

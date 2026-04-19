@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: linen;
+}
+
+header{
+    background-image: url(./mountain.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 150px;
+}
+
+a{
+   text-decoration: none;
+   color: inherit;
+}
+
+#header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+
+.mainu{
+    display: flex;
+    gap: 30px;
+    font-weight: bolder;
+}
+
+#info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+.para{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+}
+
+h1{
+    color: white;
+    font-weight: bolder;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.image{
+    width: 30%;
+    height: 200px;
+}
+
+.image > img{
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px gainsboro;
+}
+
+.about{
+    width: 35%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+#about{
+   color: gray;
+}
+
+#gallery{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 50px;
+}
+
+.gallery{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.box > img{
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: gainsboro;
+    padding: 20px;
+    font-weight: bold;
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px){
+
+/* Header text center */
+
+#header{
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+/* Menu stack */
+
+.mainu{
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Hero section spacing */
+
+#info{
+    margin-top: 50px;
+    padding: 0 15px;
+    text-align: center;
+}
+
+/* About section stack */
+
+main{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* About image resize */
+
+.image{
+    width: 90%;
+    height: auto;
+}
+
+.image > img{
+    width: 100%;
+    max-width: 300px;
+}
+
+/* About text width */
+
+.about{
+    width: 90%;
+    height: auto;
+}
+
+/* Gallery images */
+
+.box > img{
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+/* Footer text smaller */
+
+footer{
+    font-size: 14px;
+}
+
+}
+
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (min-width: 769px) and (max-width: 1024px){
+
+.image{
+    width: 45%;
+}
+
+.about{
+    width: 45%;
+}
+
+}
